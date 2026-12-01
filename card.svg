@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#fdf6ec"/>
+  <g>
+    <circle cx="430" cy="120" r="14" fill="#e8dcc8"/>
+    <circle cx="480" cy="120" r="14" fill="#1c7c3c"/>
+    <circle cx="530" cy="120" r="18" fill="#e8722a"/>
+    <circle cx="580" cy="120" r="14" fill="#e8dcc8"/>
+    <circle cx="630" cy="120" r="14" fill="#e8dcc8"/>
+    <circle cx="680" cy="120" r="14" fill="#e8dcc8"/>
+    <circle cx="730" cy="120" r="14" fill="#e8dcc8"/>
+  </g>
+  <circle cx="600" cy="300" r="110" fill="#f5a25d" stroke="#3d2f23" stroke-width="9"/>
+  <path d="M525 235 L510 155 L575 200 Z" fill="#f5a25d" stroke="#3d2f23" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M675 235 L690 155 L625 200 Z" fill="#f5a25d" stroke="#3d2f23" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="565" cy="285" r="12" fill="#3d2f23"/>
+  <circle cx="635" cy="285" r="12" fill="#3d2f23"/>
+  <path d="M575 330 Q600 350 625 330" fill="none" stroke="#3d2f23" stroke-width="9" stroke-linecap="round"/>
+  <rect x="230" y="450" width="330" height="110" rx="24" fill="#e2f4e6"/>
+  <text x="395" y="528" text-anchor="middle" font-family="sans-serif" font-size="72" font-weight="bold" fill="#1c7c3c">Katten ✓</text>
+  <rect x="600" y="450" width="370" height="110" rx="24" fill="#fdeaea"/>
+  <text x="785" y="528" text-anchor="middle" font-family="sans-serif" font-size="72" font-weight="bold" fill="#c0272d">sover. ✗</text>
+  <rect x="380" y="640" width="440" height="150" rx="40" fill="#e8722a"/>
+  <circle cx="480" cy="715" r="34" fill="#fffdf8"/>
+  <rect x="468" y="685" width="24" height="42" rx="12" fill="#e8722a"/>
+  <path d="M456 715 Q456 745 480 745 Q504 745 504 715" fill="none" stroke="#e8722a" stroke-width="8"/>
+  <text x="640" y="735" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#fff">Försök igen</text>
+</svg>

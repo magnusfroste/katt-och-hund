@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fdf6ec"/>
+  <circle cx="330" cy="330" r="150" fill="#f5a25d" stroke="#3d2f23" stroke-width="10"/>
+  <path d="M225 235 L205 130 L295 190 Z" fill="#f5a25d" stroke="#3d2f23" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M435 235 L455 130 L365 190 Z" fill="#f5a25d" stroke="#3d2f23" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="280" cy="310" r="16" fill="#3d2f23"/>
+  <circle cx="380" cy="310" r="16" fill="#3d2f23"/>
+  <path d="M300 370 Q330 395 360 370" fill="none" stroke="#3d2f23" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="870" cy="330" r="150" fill="#b98a5e" stroke="#3d2f23" stroke-width="10"/>
+  <ellipse cx="745" cy="270" rx="45" ry="85" fill="#8a6242" stroke="#3d2f23" stroke-width="10"/>
+  <ellipse cx="995" cy="270" rx="45" ry="85" fill="#8a6242" stroke="#3d2f23" stroke-width="10"/>
+  <circle cx="820" cy="310" r="16" fill="#3d2f23"/>
+  <circle cx="920" cy="310" r="16" fill="#3d2f23"/>
+  <ellipse cx="870" cy="375" rx="26" ry="18" fill="#3d2f23"/>
+  <path d="M840 405 Q870 430 900 405" fill="none" stroke="#3d2f23" stroke-width="10" stroke-linecap="round"/>
+  <text x="600" y="90" text-anchor="middle" font-family="sans-serif" font-size="72" font-weight="bold" fill="#3d2f23">Katt och Hund</text>
+  <text x="600" y="570" text-anchor="middle" font-family="sans-serif" font-size="40" fill="#7a6a58">Läs högt – en mening i taget</text>
+</svg>

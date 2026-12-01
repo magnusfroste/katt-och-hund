@@ -1,0 +1,62 @@
+[
+ {
+  "id": "s0",
+  "subject": "a happy orange striped cat curled up asleep on a round green cushion, eyes closed, peaceful smile, flat soft shapes, thick dark outlines",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s1",
+  "subject": "a happy brown dog with floppy ears running fast, legs stretched out, ears flying behind, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s2",
+  "subject": "a happy orange striped cat eating from a red bowl of food, head lowered into the bowl, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s3",
+  "subject": "a happy brown dog with floppy ears jumping after a round red ball in the air, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s4",
+  "subject": "a happy orange striped cat drinking milk from a white saucer, tongue out, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s5",
+  "subject": "a happy orange striped cat and a happy brown dog with floppy ears playing together with a ball of yellow yarn, flat soft shapes, thick dark outlines, friendly faces",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s6",
+  "subject": "a happy orange striped cat sitting with eyes half closed in a warm beam of sunlight from a big yellow sun in the corner, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s7",
+  "subject": "a happy brown dog with floppy ears standing and wagging its tail, small curved motion lines beside the tail, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s8",
+  "subject": "a happy orange striped cat climbing high up the trunk of a big tree, claws holding on, flat soft shapes, thick dark outlines, friendly face",
+  "background": false,
+  "size": "400x300"
+ },
+ {
+  "id": "s9",
+  "subject": "a happy orange striped cat and a happy brown dog with floppy ears sitting close side by side as best friends with a small heart between them, flat soft shapes, thick dark outlines, friendly faces",
+  "background": false,
+  "size": "400x300"
+ }
+]

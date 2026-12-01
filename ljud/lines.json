@@ -1,0 +1,19 @@
+[
+  { "id": "hej", "text": "Hej! Läs meningen högt för katten och hunden." },
+  { "id": "instruktion", "text": "Tryck på mikrofonen och läs meningen högt. Tryck igen när du har läst klart." },
+  { "id": "bra", "text": "Bra jobbat! Alla ord är rätt!" },
+  { "id": "nastan", "text": "Nästan! Titta på de röda orden och försök igen." },
+  { "id": "tyst", "text": "Jag hörde inget. Läs lite högre och närmare mikrofonen." },
+  { "id": "fel", "text": "Det gick inte att lyssna just nu. Tryck på Jag har läst för att gå vidare." },
+  { "id": "klar", "text": "Du har läst alla meningar! Katten och hunden är så glada!" },
+  { "id": "s0", "text": "Katten sover." },
+  { "id": "s1", "text": "Hunden springer." },
+  { "id": "s2", "text": "Katten äter mat." },
+  { "id": "s3", "text": "Hunden jagar en boll." },
+  { "id": "s4", "text": "Katten dricker mjölk." },
+  { "id": "s5", "text": "Hunden och katten leker." },
+  { "id": "s6", "text": "Katten sitter i solen." },
+  { "id": "s7", "text": "Hunden viftar på svansen." },
+  { "id": "s8", "text": "Katten klättrar högt." },
+  { "id": "s9", "text": "Hunden och katten är vänner." }
+]
