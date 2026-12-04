@@ -10,13 +10,23 @@ Shipholm (`download_source`, arkiv 20261201T090910Z-fc38c246).
 ## Filer
 
 ```
-assets/index-CWUcsQvq.css
-assets/index-VPzFi_M_.js
+assets/index-B-vqOV5D.css
+assets/index-Biy_wpW5.js
 bilder/_sidor.json
 bilder/hund.svg
 bilder/ikon.svg
 bilder/katt.svg
 bilder/pictures.json
+bilder/s0.svg
+bilder/s1.svg
+bilder/s2.svg
+bilder/s3.svg
+bilder/s4.svg
+bilder/s5.svg
+bilder/s6.svg
+bilder/s7.svg
+bilder/s8.svg
+bilder/s9.svg
 card.svg
 favicon.svg
 index.html
